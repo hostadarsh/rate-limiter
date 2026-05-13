@@ -1,0 +1,17 @@
+1. Run Redis
+=> PowerShell -> wsl -> (Inside Ubuntu) redis-server 
+=> Check if it is running -> redis-cli ping -> (Expect) PONG
+
+
+2. Check Health of the Project 
+=>  curl.exe http://localhost:8080/gateway/health
+
+
+3. Testing and running bash file 
+=> Run wsl ./test.sh
+
+4. Start the project 
+=> open 3 powerShell terminal :-
+   1. .\gradlew clean  ->  .\gradlew bootRun
+   2. curl http://localhost:8080/gateway/health OR curl.exe http://localhost:8080/gateway/health   
+   3. bash test.sh
